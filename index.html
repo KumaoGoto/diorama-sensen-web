@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>ジオラマ戦線</title>
+<meta name="description" content="夜の模型部室。塗り残しのグレーのどうぶつたちが、ジオラマを灰色に戻しはじめた。塗装済みのどうぶつ小隊を指一本で率いて、台座をひとつずつ塗り戻そう。">
+<link rel="canonical" href="https://diorama-sensen.kumao.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ジオラマ戦線">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://diorama-sensen.kumao.app/">
+<meta property="og:title" content="ジオラマ戦線">
+<meta property="og:description" content="夜の模型部室。塗り残しのグレーのどうぶつたちが、ジオラマを灰色に戻しはじめた。塗装済みのどうぶつ小隊を指一本で率いて、台座をひとつずつ塗り戻そう。">
+<meta property="og:image" content="https://diorama-sensen.kumao.app/assets/og/diorama-sensen-og-1.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="カッターマットの上のジオラマと、題字「ジオラマ戦線」。緑の台座に、青く塗られたどうぶつのフィギュアと白い司令部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ジオラマ戦線">
+<meta name="twitter:description" content="夜の模型部室。塗り残しのグレーのどうぶつたちが、ジオラマを灰色に戻しはじめた。塗装済みのどうぶつ小隊を指一本で率いて、台座をひとつずつ塗り戻そう。">
+<meta name="twitter:image" content="https://diorama-sensen.kumao.app/assets/og/diorama-sensen-og-1.jpg">
+<meta name="twitter:image:alt" content="カッターマットの上のジオラマと、題字「ジオラマ戦線」。緑の台座に、青く塗られたどうぶつのフィギュアと白い司令部">
+<meta name="theme-color" content="#2a2520">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ジオラマ戦線">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<script type="importmap">{"imports": {"three": "./v/0a22d2d65401/vendor/three/three.module.js"}}</script>
+<link rel="preload" href="fonts/zen-maru-gothic-700.a2163430.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/zen-maru-gothic-900.a6a877aa.woff" as="font" type="font/woff" crossorigin>
+<link rel="modulepreload" href="v/0a22d2d65401/js/main.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/render/gfx.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/render/battleview.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/render/baseview.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/render/animals.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/render/portraits.gen.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/input.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/meta.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/config.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/stages.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/battle.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/net.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/vsplay.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/clip.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/leaders.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/store.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/sfx.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/share.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/ui/icons.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/rng.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/render/tex.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/render/models.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/render/desk.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/render/fx.js">
+<link rel="modulepreload" href="v/0a22d2d65401/js/dmath.js">
+<link rel="modulepreload" href="v/0a22d2d65401/vendor/three/three.module.js">
+<link rel="stylesheet" href="v/0a22d2d65401/app.css">
+</head>
+<body>
+<canvas id="stage" aria-label="机の上のジオラマ"></canvas>
+<div id="ui">
+  <section id="s-title" class="screen" hidden>
+    <div class="t-box">
+      <div class="t-head">
+        <p class="t-kicker">夜の模型部室</p>
+        <h1 class="t-logo"><span>ジオラマ</span><span>戦線</span></h1>
+        <p class="t-tag">灰色に戻された台座を、<br>どうぶつ小隊で塗り戻せ</p>
+      </div>
+      <div class="t-acts">
+        <div class="t-chal" hidden><p><b>挑戦状がとどいた</b><span class="t-chal-b"></span></p><button class="btn btn-ok" data-act="chal"><i data-ic="play"></i>挑戦を受ける</button></div>
+        <div class="t-chal t-inv" hidden><p><b>対戦の招待がとどいた</b><span class="t-inv-b"></span></p><button class="btn btn-ok" data-act="inv"><i data-ic="target"></i>対戦に入る</button></div>
+        <button class="btn btn-big btn-start" data-act="start"><i data-ic="play"></i>はじめる</button>
+        <div class="t-more"><button class="btn btn-sm btn-sub t-daily" data-act="daily"><i data-ic="flag"></i>今日の1面<small class="t-no"></small></button><button class="btn btn-sm btn-sub t-vs" data-act="vs"><i data-ic="target"></i>オンライン対戦</button></div>
+        <div id="web-title"></div>
+      </div>
+    </div>
+    <p class="t-ver"></p>
+  </section>
+  <section id="s-base" class="screen" hidden>
+    <header class="topbar">
+      <div class="res" data-r="plastic"><i data-ic="plastic"></i><b>0</b></div>
+      <div class="res" data-r="paint"><i data-ic="paint"></i><b>0</b></div>
+      <div class="res" data-r="glue"><i data-ic="glue"></i><b>0</b></div>
+      <div class="res" data-r="blueprints"><i data-ic="blueprints"></i><b>0</b></div>
+      <i class="br"></i>
+      <div class="res medal"><i data-ic="medal"></i><b>0</b></div>
+      <div class="power"><i data-ic="shield"></i><span>戦力</span><b>0</b></div>
+      <button class="btn-round" data-act="settings" aria-label="せってい"><i data-ic="gear"></i></button>
+    </header>
+    <div id="tags"></div>
+    <button class="collect" data-act="collect" hidden><i data-ic="plastic"></i><span>まとめて受け取る</span><em></em></button>
+    <div class="hint" hidden></div>
+    <nav class="dock">
+      <button class="dock-b" data-act="squad"><i data-ic="helmet"></i><span>部隊</span></button>
+      <button class="btn btn-go" data-act="sortie"><i data-ic="flag"></i><span>出撃</span></button>
+      <button class="dock-b" data-act="tasks"><i data-ic="clipboard"></i><span>お題</span><em class="badge" hidden></em></button>
+    </nav>
+  </section>
+  <section id="s-hud" class="screen" hidden>
+    <header class="hud-top">
+      <div class="hud-goal"><b class="hud-name"></b><span class="hud-text"></span></div>
+      <div class="hud-bar"><div class="hud-track"><b class="hud-fill"></b></div><i class="hud-end" data-ic="flag"></i></div>
+      <div class="hud-count"><i data-ic="dog"></i><span class="hud-squad">0</span><small>体</small></div>
+      <button class="btn-round" data-act="pause" aria-label="一時停止"><i data-ic="pause"></i></button>
+    </header>
+    <div class="hud-msg"></div>
+    <div class="hud-left">
+      <button class="hud-form" data-act="form"><i class="hud-ic" data-ic="tight"></i><span>密集</span><small>きりかえ</small></button>
+    </div>
+    <div class="hud-right">
+      <button class="hud-skill" data-act="skill"><i class="ring"></i><i class="hud-ic" data-ic="burst"></i><b></b><small>スキル</small></button>
+      <button class="hud-strike" data-act="strike"><i class="ring"></i><i class="hud-ic" data-ic="target"></i><b>支援</b><small>砲撃</small></button>
+    </div>
+    <div id="squadTag" aria-hidden="true"><b>0</b></div>
+    <div id="goalMark" class="goal-mark" hidden aria-hidden="true"><i class="gm-arrow" data-ic="arrow"></i><b></b></div>
+    <div class="vs-hud" aria-label="司令部の残り"><div class="vs-side me"><span>あなた</span><em><i></i></em></div><b class="vs-time">3:00</b><div class="vs-side foe"><em><i></i></em><span class="vs-foe-n"><b>0</b><small>体</small></span><span><b class="vs-foe-name"></b></span></div></div>
+    <div id="vsWait" class="vs-waitbar" hidden><i class="spin"></i><b>通信を待っています…</b></div>
+    <div id="vsIntro" class="vs-intro" hidden aria-live="polite">
+      <div class="vi-card"><div class="vi-side me"><span class="vi-badge"></span><b class="vi-name"></b><small>あなた</small></div><b class="vi-vs">VS</b><div class="vi-side foe"><span class="vi-badge"></span><b class="vi-name"></b><small>相手</small></div></div>
+      <p class="vi-sub"></p>
+      <b class="vi-count"></b>
+    </div>
+    <div class="hud-hint" hidden>画面をなぞると<br>隊長が動く</div>
+  </section>
+  <div id="sheet" class="sheet" hidden>
+    <div class="sheet-scrim" data-act="close"></div>
+    <div class="sheet-card" role="dialog" aria-modal="true">
+      <button class="sheet-x" data-act="close" aria-label="閉じる"><i data-ic="close"></i></button>
+      <div class="sheet-body"></div>
+    </div>
+  </div>
+  <div id="result" class="result" hidden></div>
+  <div id="clipBar" class="clip-bar" hidden><b>動画を作っています…</b><span class="clip-prog"><i></i></span><button class="btn btn-sm btn-sub" data-act="clip-cancel">やめる</button></div>
+  <div id="photo" class="photo" hidden>
+    <div class="ph-guide" aria-hidden="true"></div>
+    <p class="ph-hint">なぞって回す・2本指で寄る・枠の中が写る</p>
+    <div class="ph-flash"></div>
+    <div class="ph-bar">
+      <div class="ph-row">
+        <button class="ph-chip" data-act="ph-pose" data-p="Idle">ふつう</button><button class="ph-chip" data-act="ph-pose" data-p="Win">よろこぶ</button><button class="ph-chip" data-act="ph-pose" data-p="Lose">しょんぼり</button><button class="ph-chip" data-act="ph-look">こっち向いて</button>
+      </div>
+      <div class="ph-row main">
+        <button class="btn btn-sub ph-side" data-act="ph-back">もどる</button>
+        <button class="ph-shutter" data-act="ph-shot" aria-label="撮る"><i></i></button>
+        <button class="btn btn-sub ph-side" data-act="ph-blur">ぼかし 中</button>
+      </div>
+    </div>
+  </div>
+  <div id="floats" aria-hidden="true"></div>
+  <div id="fade" aria-hidden="true"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="loading" class="loading"><div class="ld-box"><p class="ld-logo"><span>ジオラマ</span><span>戦線</span></p><div class="ld-bar"><i></i></div><p class="ld-text">台座を組み立て中…</p></div></div>
+</div>
+<script src="v/0a22d2d65401/js/web.js"></script>
+<script type="module" src="v/0a22d2d65401/js/main.js"></script>
+</body>
+</html>
